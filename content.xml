@@ -1,0 +1,1095 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>flux</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260519101400TPTGF3</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202605191014000FMOIS</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>ECOS DEL PASADO EN LA ERA DIGITAL: INVESTIGACIÓN CRÍTICA DE LA EDAD MEDIA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>2º ESO - GEOGRAFÍA E HISTORIA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>RICARDO GIRELA FERNÁNDEZ</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>La situación de aprendizaje se articula en torno al análisis de la Edad Media como periodo histórico, abordado desde una perspectiva de investigación guiada en entornos digitales. El eje vertebrador es el desarrollo del pensamiento crítico y la alfabetización mediática en el tratamiento de la información
+histórica en la red.
+El alumnado se enfrenta al reto de reconstruir aspectos clave de la sociedad medieval a partir de fuentes digitales diversas, adoptando un rol activo como investigador.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>flux</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779178394886</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>nunito</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpccvnfv-hj073uddv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>INTRODUCCIÓN</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpccvnfv-hj073uddv</odePageId>
+      <odeBlockId>block-1778702999901-uz74t5lit</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpccvnfv-hj073uddv</odePageId>
+          <odeBlockId>block-1778702999901-uz74t5lit</odeBlockId>
+          <odeIdeviceId>idevice-1778702999898-p9f4cg30g</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>🏰 ECOS DEL PASADO EN LA ERA DIGITAL<br />Investigación crítica de la Edad Media<br />Bienvenidos y bienvenidas a esta aventura histórica<br />Durante las próximas semanas os convertiréis en investigadores e investigadoras de la Edad Media. A través de herramientas digitales descubriréis cómo vivían las personas en esta época, cómo funcionaban los castillos, las ciudades y los reinos, y aprenderéis a distinguir los hechos reales de las leyendas.</p>
+<p>Trabajaréis en equipo para buscar información fiable, analizar fuentes históricas y crear un producto digital creativo utilizando vuestro pensamiento crítico y vuestra competencia digital.</p>
+<p>🎯 Vuestra misión<br />- Investigar diferentes aspectos de la Edad Media.<br />- Utilizar herramientas digitales de forma responsable.<br />- Trabajar de manera colaborativa.<br />- Crear y compartir contenidos originales.<br />⚔️ El pasado os espera… ¡comienza la investigación! 📜💻</p>
+<p><img src="{{context_path}}/content/resources/PORTADA.png" width="1280" height="853" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778702999898-p9f4cg30g","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>🏰 ECOS DEL PASADO EN LA ERA DIGITAL<br />Investigación crítica de la Edad Media<br />Bienvenidos y bienvenidas a esta aventura histórica<br />Durante las próximas semanas os convertiréis en investigadores e investigadoras de la Edad Media. A través de herramientas digitales descubriréis cómo vivían las personas en esta época, cómo funcionaban los castillos, las ciudades y los reinos, y aprenderéis a distinguir los hechos reales de las leyendas.</p>\n<p>Trabajaréis en equipo para buscar información fiable, analizar fuentes históricas y crear un producto digital creativo utilizando vuestro pensamiento crítico y vuestra competencia digital.</p>\n<p>🎯 Vuestra misión<br />- Investigar diferentes aspectos de la Edad Media.<br />- Utilizar herramientas digitales de forma responsable.<br />- Trabajar de manera colaborativa.<br />- Crear y compartir contenidos originales.<br />⚔️ El pasado os espera… ¡comienza la investigación! 📜💻</p>\n<p><img src=\"{{context_path}}/content/resources/PORTADA.png\" width=\"1280\" height=\"853\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpccvng5-2vewci696</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACIÓN DEL PROYECTO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>PRESENTACIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpccvng5-2vewci696</odePageId>
+      <odeBlockId>block-1778702373605-vlt0xt5g2</odeBlockId>
+      <blockName>COMENZAMOS NUESTRO PROYECTO</blockName>
+      <iconName>start</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpccvng5-2vewci696</odePageId>
+          <odeBlockId>block-1778702373605-vlt0xt5g2</odeBlockId>
+          <odeIdeviceId>idevice-1778702373605-7yd6twocn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Antes de comenzar la investigación, observad atentamente la siguiente presentación interactiva. En ella encontraréis los aspectos más importantes del proyecto: las actividades que realizaremos, los objetivos, las herramientas digitales que utilizaremos, la forma de trabajo y el producto final que tendréis que crear.</p>
+<p>📌 Explorad cada apartado con atención, ya que esta guía os ayudará a comprender vuestra misión durante todo el proyecto.<br /></p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHHUVFTEdk/M7ORRWvkIxmHWfqrqIrcgw/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen"> </iframe></div>
+<p><a href="https://www.canva.com/design/DAHHUVFTEdk/M7ORRWvkIxmHWfqrqIrcgw/view?utm_content=DAHHUVFTEdk&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">Presentación de Proyecto moderna alegre blanca </a> de Ricardo Girela</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778702373605-7yd6twocn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Antes de comenzar la investigación, observad atentamente la siguiente presentación interactiva. En ella encontraréis los aspectos más importantes del proyecto: las actividades que realizaremos, los objetivos, las herramientas digitales que utilizaremos, la forma de trabajo y el producto final que tendréis que crear.</p>\n<p>📌 Explorad cada apartado con atención, ya que esta guía os ayudará a comprender vuestra misión durante todo el proyecto.<br /></p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHHUVFTEdk/M7ORRWvkIxmHWfqrqIrcgw/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\"> </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHHUVFTEdk/M7ORRWvkIxmHWfqrqIrcgw/view?utm_content=DAHHUVFTEdk&utm_campaign=designshare&utm_medium=embeds&utm_source=link\" target=\"_blank\" rel=\"noopener\">Presentación de Proyecto moderna alegre blanca </a> de Ricardo Girela</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpccvng8-rxzu78h2p</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PROTECCIÓN DE DATOS Y CIUDADANÍA DIGITAL</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DE DATOS Y CIUDADANÍA DIGITAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DE DATOS Y CIUDADANÍA DIGITAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>PROTECCIÓN DE DATOS Y CIUDADANÍA DIGITAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpccvng8-rxzu78h2p</odePageId>
+      <odeBlockId>block-1778702455134-o14wqiia3</odeBlockId>
+      <blockName>LICENCIAS Y SEGURIDAD</blockName>
+      <iconName>agreement</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpccvng8-rxzu78h2p</odePageId>
+          <odeBlockId>block-1778702455134-o14wqiia3</odeBlockId>
+          <odeIdeviceId>idevice-1778702455134-59t36frsm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="position: relative; width: 100%; height: 0; padding-top: 100.0000%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHJSgMXi3I/I0QkoyW9iyBz-xN4A-tq0A/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHJSgMXi3I/I0QkoyW9iyBz-xN4A-tq0A/view?utm_content=DAHJSgMXi3I&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">Diseño</a> de Ricardo Girela</p>
+<p>Antes de comenzar a trabajar con herramientas digitales, es importante conocer cómo proteger nuestra información y actuar de forma segura y responsable en Internet.</p>
+<p>📌 En la siguiente infografía encontraréis algunos consejos básicos sobre protección de datos, privacidad y ciudadanía digital que deberéis tener presentes durante todo el proyecto. Seguid estas recomendaciones para hacer un uso seguro y responsable de las tecnologías digitales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778702455134-59t36frsm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"position: relative; width: 100%; height: 0; padding-top: 100.0000%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHJSgMXi3I/I0QkoyW9iyBz-xN4A-tq0A/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHJSgMXi3I/I0QkoyW9iyBz-xN4A-tq0A/view?utm_content=DAHJSgMXi3I&utm_campaign=designshare&utm_medium=embeds&utm_source=link\" target=\"_blank\" rel=\"noopener\">Diseño</a> de Ricardo Girela</p>\n<p>Antes de comenzar a trabajar con herramientas digitales, es importante conocer cómo proteger nuestra información y actuar de forma segura y responsable en Internet.</p>\n<p>📌 En la siguiente infografía encontraréis algunos consejos básicos sobre protección de datos, privacidad y ciudadanía digital que deberéis tener presentes durante todo el proyecto. Seguid estas recomendaciones para hacer un uso seguro y responsable de las tecnologías digitales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpccvngb-3aqo8v2o3</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpccvngb-3aqo8v2o3</odePageId>
+      <odeBlockId>block-1778702652894-zvbj099g5</odeBlockId>
+      <blockName>Desarrollo del proyecto y recursos esenciales</blockName>
+      <iconName>geography</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpccvngb-3aqo8v2o3</odePageId>
+          <odeBlockId>block-1778702652894-zvbj099g5</odeBlockId>
+          <odeIdeviceId>idevice-1778702652895-5y0go177j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>📚 Desarrollo del proyecto<br />En los siguientes apartados encontraréis explicado paso a paso todo lo que realizaremos durante este proyecto: las actividades, las tareas de investigación, las herramientas digitales que utilizaremos, la organización del trabajo en equipo y el producto final que tendréis que elaborar. Es importante leer cada sección con atención para comprender correctamente vuestra misión y poder avanzar de forma organizada durante toda la investigación.</p>
+<p><br /></p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 480px; height: 352px; max-width: 100%;"><iframe width="100" height="100" style="width: 100%; height: 100%; display: block; padding: 0; margin: 0;" src="https://padlet.com/padlets/gbye5yc9482g1293/embeds/preview_embed" frameborder="0"></iframe></div>
+<p></p>
+<p>🌐 Recursos y búsqueda de información<br />Para ayudaros en vuestra investigación, encontraréis un espacio con diferentes recursos digitales y páginas web recomendadas donde podréis buscar información fiable sobre la Edad Media. Utilizad estos materiales para obtener ideas, ampliar conocimientos y aprender a seleccionar información segura y adecuada para vuestro trabajo.</p>
+<p><a href="https://www.symbaloo.com/shared/AAAAAcjk8UMAA41-5ERjqA==" title="Symabloo">https://www.symbaloo.com/shared/AAAAAcjk8UMAA41-5ERjqA==</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778702652895-5y0go177j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>📚 Desarrollo del proyecto<br />En los siguientes apartados encontraréis explicado paso a paso todo lo que realizaremos durante este proyecto: las actividades, las tareas de investigación, las herramientas digitales que utilizaremos, la organización del trabajo en equipo y el producto final que tendréis que elaborar. Es importante leer cada sección con atención para comprender correctamente vuestra misión y poder avanzar de forma organizada durante toda la investigación.</p>\n<p><br /></p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 480px; height: 352px; max-width: 100%;\"><iframe width=\"100\" height=\"100\" style=\"width: 100%; height: 100%; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/padlets/gbye5yc9482g1293/embeds/preview_embed\" frameborder=\"0\"></iframe></div>\n<p></p>\n<p>🌐 Recursos y búsqueda de información<br />Para ayudaros en vuestra investigación, encontraréis un espacio con diferentes recursos digitales y páginas web recomendadas donde podréis buscar información fiable sobre la Edad Media. Utilizad estos materiales para obtener ideas, ampliar conocimientos y aprender a seleccionar información segura y adecuada para vuestro trabajo.</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAAcjk8UMAA41-5ERjqA==\" title=\"Symabloo\">https://www.symbaloo.com/shared/AAAAAcjk8UMAA41-5ERjqA==</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpccvngd-xitvzc6hk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>HERRAMIENTA DE CURACIÓN</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HERRAMIENTA DE CURACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HERRAMIENTA DE CURACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>HERRAMIENTA DE CURACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpccvngd-xitvzc6hk</odePageId>
+      <odeBlockId>block-1778702594098-7ttttncvz</odeBlockId>
+      <blockName>¡A SALVAR EL PLANETA!</blockName>
+      <iconName>play</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpccvngd-xitvzc6hk</odePageId>
+          <odeBlockId>block-1778702594098-7ttttncvz</odeBlockId>
+          <odeIdeviceId>idevice-1778702594098-ijonota3a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>🎨 ¡Ha llegado el momento de crear!<br />Para elaborar vuestro producto final vais a utilizar la herramienta Canva, una aplicación muy sencilla y creativa con la que podréis diseñar vuestra propia infografía digital sobre la Edad Media.</p>
+<p>En ella tendréis que recoger los aspectos más importantes de vuestra investigación: cómo vivían las personas, cómo eran los castillos, la sociedad medieval, el arte, la cultura o cualquier tema que descubráis durante el proyecto.</p>
+<p>💡 Lo más importante será saber elegir bien la información, organizarla con claridad y presentarla de forma visual y atractiva para que vuestro trabajo resulte interesante y fácil de entender.</p>
+<p>Además, con Canva podréis trabajar en equipo, compartir ideas y dar rienda suelta a vuestra creatividad utilizando imágenes, colores, iconos y plantillas. ¡Seguro que conseguiréis crear trabajos increíbles! 📜✨</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778702594098-ijonota3a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>🎨 ¡Ha llegado el momento de crear!<br />Para elaborar vuestro producto final vais a utilizar la herramienta Canva, una aplicación muy sencilla y creativa con la que podréis diseñar vuestra propia infografía digital sobre la Edad Media.</p>\n<p>En ella tendréis que recoger los aspectos más importantes de vuestra investigación: cómo vivían las personas, cómo eran los castillos, la sociedad medieval, el arte, la cultura o cualquier tema que descubráis durante el proyecto.</p>\n<p>💡 Lo más importante será saber elegir bien la información, organizarla con claridad y presentarla de forma visual y atractiva para que vuestro trabajo resulte interesante y fácil de entender.</p>\n<p>Además, con Canva podréis trabajar en equipo, compartir ideas y dar rienda suelta a vuestra creatividad utilizando imágenes, colores, iconos y plantillas. ¡Seguro que conseguiréis crear trabajos increíbles! 📜✨</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpccvngf-53cws2fv9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>LINEA TEMPORAL</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LINEA TEMPORAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LINEA TEMPORAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>LINEA TEMPORAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpccvngf-53cws2fv9</odePageId>
+      <odeBlockId>block-1778702720645-4jmmwljlq</odeBlockId>
+      <blockName>NUESTRA LÍNEA DEL TIEMPO</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpccvngf-53cws2fv9</odePageId>
+          <odeBlockId>block-1778702720645-4jmmwljlq</odeBlockId>
+          <odeIdeviceId>idevice-1778702720645-ya0oha3zg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>⏳ Línea temporal del proyecto<br />A continuación encontraréis la línea temporal del proyecto, donde podréis ver organizadas las ocho sesiones en las que trabajaremos durante esta aventura medieval.</p>
+<p>📌 En cada sesión aparecerán las actividades, tareas y objetivos que iremos realizando paso a paso. Esta planificación os ayudará a organizar vuestro trabajo, seguir el ritmo del proyecto y saber qué haremos en cada momento. ¡Preparad vuestros materiales y comenzamos el viaje a la Edad Media! 🏰📜</p>
+<p><br /></p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 138.0952%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHIHE8qHBg/zFO3zbjEVvKRKCBq1ezvlg/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHIHE8qHBg/zFO3zbjEVvKRKCBq1ezvlg/view?utm_content=DAHIHE8qHBg&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">LINEA TEMPORAL 7.1</a> de Ricardo Girela</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778702720645-ya0oha3zg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>⏳ Línea temporal del proyecto<br />A continuación encontraréis la línea temporal del proyecto, donde podréis ver organizadas las ocho sesiones en las que trabajaremos durante esta aventura medieval.</p>\n<p>📌 En cada sesión aparecerán las actividades, tareas y objetivos que iremos realizando paso a paso. Esta planificación os ayudará a organizar vuestro trabajo, seguir el ritmo del proyecto y saber qué haremos en cada momento. ¡Preparad vuestros materiales y comenzamos el viaje a la Edad Media! 🏰📜</p>\n<p><br /></p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 138.0952%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHIHE8qHBg/zFO3zbjEVvKRKCBq1ezvlg/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHIHE8qHBg/zFO3zbjEVvKRKCBq1ezvlg/view?utm_content=DAHIHE8qHBg&utm_campaign=designshare&utm_medium=embeds&utm_source=link\" target=\"_blank\" rel=\"noopener\">LINEA TEMPORAL 7.1</a> de Ricardo Girela</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpccvngi-3bazkefps</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpccvngi-3bazkefps</odePageId>
+      <odeBlockId>block-1778702692394-hmv7gys3u</odeBlockId>
+      <blockName>GUÍA DIDÁCTICA</blockName>
+      <iconName>technology</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpccvngi-3bazkefps</odePageId>
+          <odeBlockId>block-1778702692394-hmv7gys3u</odeBlockId>
+          <odeIdeviceId>idevice-1778702692394-kietn3nq7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="position: relative; width: 100%; height: 0; padding-top: 70.7071%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHJk_S5d8c/AfwyEm1jLPjQ9USY3_TLTg/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHJk_S5d8c/AfwyEm1jLPjQ9USY3_TLTg/view?utm_content=DAHJk_S5d8c&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">6.1. Asociamos tareas a Criterios de evaluación.pdf</a> de Ricardo Girela</p>
+<p></p>
+<p>A continuación se presenta un recurso elaborado en Canva en el que se recogen de forma clara y organizada los elementos fundamentales de esta actividad sobre la Edad Media, pensada especialmente para el alumnado de 2.º de ESO.</p>
+<p>En este material podréis encontrar los criterios de evaluación, que os ayudarán a comprender qué aspectos se tendrán en cuenta a la hora de valorar vuestro trabajo y qué se espera de cada uno de vosotros. También se incluye el agrupamiento, donde se detalla cómo trabajaréis (individualmente, en parejas o en pequeños grupos), fomentando la cooperación y el aprendizaje entre compañeros. Por último, aparece el tiempo aproximado de realización de la tarea, para que podáis organizaros bien y avanzar paso a paso sin prisas, pero con constancia.</p>
+<p>La idea es que este Canva os sirva como guía sencilla y visual durante el desarrollo de la actividad, para que sepáis en todo momento qué hacer y cómo hacerlo. Si tenéis dudas, ¡podéis volver a él siempre que lo necesitéis!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778702692394-kietn3nq7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"position: relative; width: 100%; height: 0; padding-top: 70.7071%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHJk_S5d8c/AfwyEm1jLPjQ9USY3_TLTg/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHJk_S5d8c/AfwyEm1jLPjQ9USY3_TLTg/view?utm_content=DAHJk_S5d8c&utm_campaign=designshare&utm_medium=embeds&utm_source=link\" target=\"_blank\" rel=\"noopener\">6.1. Asociamos tareas a Criterios de evaluación.pdf</a> de Ricardo Girela</p>\n<p></p>\n<p>A continuación se presenta un recurso elaborado en Canva en el que se recogen de forma clara y organizada los elementos fundamentales de esta actividad sobre la Edad Media, pensada especialmente para el alumnado de 2.º de ESO.</p>\n<p>En este material podréis encontrar los criterios de evaluación, que os ayudarán a comprender qué aspectos se tendrán en cuenta a la hora de valorar vuestro trabajo y qué se espera de cada uno de vosotros. También se incluye el agrupamiento, donde se detalla cómo trabajaréis (individualmente, en parejas o en pequeños grupos), fomentando la cooperación y el aprendizaje entre compañeros. Por último, aparece el tiempo aproximado de realización de la tarea, para que podáis organizaros bien y avanzar paso a paso sin prisas, pero con constancia.</p>\n<p>La idea es que este Canva os sirva como guía sencilla y visual durante el desarrollo de la actividad, para que sepáis en todo momento qué hacer y cómo hacerlo. Si tenéis dudas, ¡podéis volver a él siempre que lo necesitéis!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpccvngl-23deyaqeu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>EVALUACIÓN</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>EVALUACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpccvngl-23deyaqeu</odePageId>
+      <odeBlockId>block-1778702743218-5mz0b6spo</odeBlockId>
+      <blockName>INSTRUMENTOS DE EVALUACIÓN</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpccvngl-23deyaqeu</odePageId>
+          <odeBlockId>block-1778702743218-5mz0b6spo</odeBlockId>
+          <odeIdeviceId>idevice-1778702743218-gc52n1a7p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Durante este proyecto os convertiréis en investigadores e investigadoras de la Edad Media utilizando herramientas digitales para buscar información, analizarla y compartirla con vuestros compañeros. No solo aprenderéis contenidos históricos, sino también a trabajar en equipo, seleccionar información fiable y comunicar vuestras ideas de forma clara y creativa.</p>
+<p>Para valorar vuestro trabajo y vuestro progreso, utilizaremos diferentes instrumentos de evaluación en las distintas actividades del proyecto. Cada uno servirá para observar aspectos concretos, como vuestra participación, el esfuerzo realizado, la calidad de la investigación o la presentación final de las tareas.</p>
+<p>Es importante que conozcáis desde el principio qué se va a evaluar y cómo se hará, ya que esto os ayudará a organizaros mejor, mejorar vuestro trabajo y aprender de manera más consciente durante todo el proyecto.</p>
+<p>DIANA DE EVALUACIÓN</p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 138.0952%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHIOp3KkGc/xgXA-PIDgivR6C389vTztQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHIOp3KkGc/xgXA-PIDgivR6C389vTztQ/view?utm_content=DAHIOp3KkGc&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">Diana de evaluación</a> de Ricardo Girela</p>
+<p>RÚBRICA</p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 138.0952%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHIOvSVYic/9uXtKjBSIkY6fAWWTWUeIQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHIOvSVYic/9uXtKjBSIkY6fAWWTWUeIQ/view?utm_content=DAHIOvSVYic&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">Rúbrica</a> de Ricardo Girela</p>
+<p>LISTA DE COTEJO</p>
+<p><br /></p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 138.0952%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHIOhRH_kA/AtseUzv80R_lCL64b6GNPw/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHIOhRH_kA/AtseUzv80R_lCL64b6GNPw/view?utm_content=DAHIOhRH_kA&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">LISTA DE COTEJO </a> de Ricardo Girela</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778702743218-gc52n1a7p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Durante este proyecto os convertiréis en investigadores e investigadoras de la Edad Media utilizando herramientas digitales para buscar información, analizarla y compartirla con vuestros compañeros. No solo aprenderéis contenidos históricos, sino también a trabajar en equipo, seleccionar información fiable y comunicar vuestras ideas de forma clara y creativa.</p>\n<p>Para valorar vuestro trabajo y vuestro progreso, utilizaremos diferentes instrumentos de evaluación en las distintas actividades del proyecto. Cada uno servirá para observar aspectos concretos, como vuestra participación, el esfuerzo realizado, la calidad de la investigación o la presentación final de las tareas.</p>\n<p>Es importante que conozcáis desde el principio qué se va a evaluar y cómo se hará, ya que esto os ayudará a organizaros mejor, mejorar vuestro trabajo y aprender de manera más consciente durante todo el proyecto.</p>\n<p>DIANA DE EVALUACIÓN</p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 138.0952%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHIOp3KkGc/xgXA-PIDgivR6C389vTztQ/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHIOp3KkGc/xgXA-PIDgivR6C389vTztQ/view?utm_content=DAHIOp3KkGc&utm_campaign=designshare&utm_medium=embeds&utm_source=link\" target=\"_blank\" rel=\"noopener\">Diana de evaluación</a> de Ricardo Girela</p>\n<p>RÚBRICA</p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 138.0952%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHIOvSVYic/9uXtKjBSIkY6fAWWTWUeIQ/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHIOvSVYic/9uXtKjBSIkY6fAWWTWUeIQ/view?utm_content=DAHIOvSVYic&utm_campaign=designshare&utm_medium=embeds&utm_source=link\" target=\"_blank\" rel=\"noopener\">Rúbrica</a> de Ricardo Girela</p>\n<p>LISTA DE COTEJO</p>\n<p><br /></p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 138.0952%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHIOhRH_kA/AtseUzv80R_lCL64b6GNPw/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHIOhRH_kA/AtseUzv80R_lCL64b6GNPw/view?utm_content=DAHIOhRH_kA&utm_campaign=designshare&utm_medium=embeds&utm_source=link\" target=\"_blank\" rel=\"noopener\">LISTA DE COTEJO </a> de Ricardo Girela</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpccvngm-ibtqlnbdn</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ATENCIÓN A LA DIVERSIDAD Y DUA</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ATENCIÓN A LA DIVERSIDAD Y DUA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ATENCIÓN A LA DIVERSIDAD Y DUA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpccvngm-ibtqlnbdn</odePageId>
+      <odeBlockId>block-1778705506195-231ed9763</odeBlockId>
+      <blockName>¡TODOS A POR TODAS!</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpccvngm-ibtqlnbdn</odePageId>
+          <odeBlockId>block-1778705506195-231ed9763</odeBlockId>
+          <odeIdeviceId>idevice-1778705506191-fh41g1fk6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Atención a la diversidad y Diseño Universal para el Aprendizaje (DUA)<br />Este proyecto está pensado para que todo el alumnado pueda participar, aprender y avanzar según sus capacidades, intereses y ritmos de aprendizaje. Para ello, las actividades se plantean de manera variada y flexible, utilizando diferentes formas de acceso a la información, expresión del aprendizaje y participación en las tareas.</p>
+<p>Siguiendo los principios del Diseño Universal para el Aprendizaje (DUA), trabajaréis con recursos diversos —textos, imágenes, vídeos, herramientas digitales y actividades cooperativas— que facilitarán la comprensión de los contenidos y permitirán que cada alumno y alumna pueda demostrar lo aprendido de distintas maneras.</p>
+<p>Además, se ofrecerán apoyos, adaptaciones y diferentes niveles de ayuda cuando sea necesario, favoreciendo la inclusión, la participación activa y el trabajo en equipo. El objetivo es que todos y todas podáis desarrollar vuestras habilidades, sentiros parte del proyecto y alcanzar los aprendizajes propuestos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778705506191-fh41g1fk6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Atención a la diversidad y Diseño Universal para el Aprendizaje (DUA)<br />Este proyecto está pensado para que todo el alumnado pueda participar, aprender y avanzar según sus capacidades, intereses y ritmos de aprendizaje. Para ello, las actividades se plantean de manera variada y flexible, utilizando diferentes formas de acceso a la información, expresión del aprendizaje y participación en las tareas.</p>\n<p>Siguiendo los principios del Diseño Universal para el Aprendizaje (DUA), trabajaréis con recursos diversos —textos, imágenes, vídeos, herramientas digitales y actividades cooperativas— que facilitarán la comprensión de los contenidos y permitirán que cada alumno y alumna pueda demostrar lo aprendido de distintas maneras.</p>\n<p>Además, se ofrecerán apoyos, adaptaciones y diferentes niveles de ayuda cuando sea necesario, favoreciendo la inclusión, la participación activa y el trabajo en equipo. El objetivo es que todos y todas podáis desarrollar vuestras habilidades, sentiros parte del proyecto y alcanzar los aprendizajes propuestos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpccvngp-n8nw5vwjq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpccvngp-n8nw5vwjq</odePageId>
+      <odeBlockId>block-1778705622891-dndwdbrnl</odeBlockId>
+      <blockName>Créditos</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpccvngp-n8nw5vwjq</odePageId>
+          <odeBlockId>block-1778705622891-dndwdbrnl</odeBlockId>
+          <odeIdeviceId>idevice-1778705622887-sa3stcgx3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>AUTORÍA</strong>: Ricardo Girela Fernández</p>
+<p><strong>LICENCIA DE USO:</strong> Este recurso se distribuye bajo licencia Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0).<br />Se permite su uso, adaptación y difusión siempre que se reconozca la autoría, no se utilice con fines comerciales y se comparta bajo la misma licencia.</p>
+<p><strong>BOTÓN DE DESCARGA DE ARCHIVO:</strong></p>
+<p><a href="https://drive.google.com/file/d/1PcJ1ViHX2ozqLFLE_GZPSgwKBa7RJk96/view?usp=sharing" title="">📥 DESCARGA DE ARCHIVO</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778705622887-sa3stcgx3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>AUTORÍA</strong>: Ricardo Girela Fernández</p>\n<p><strong>LICENCIA DE USO:</strong> Este recurso se distribuye bajo licencia Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0).<br />Se permite su uso, adaptación y difusión siempre que se reconozca la autoría, no se utilice con fines comerciales y se comparta bajo la misma licencia.</p>\n<p><strong>BOTÓN DE DESCARGA DE ARCHIVO:</strong></p>\n<p><a href=\"https://drive.google.com/file/d/1PcJ1ViHX2ozqLFLE_GZPSgwKBa7RJk96/view?usp=sharing\" title=\"\">📥 DESCARGA DE ARCHIVO</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
